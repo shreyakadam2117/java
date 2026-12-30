@@ -1,0 +1,12 @@
+
+public class DecisionMaking{
+ public static void main(String[] args)
+{
+  System.out.println(*******Decision Making********);
+  System.out.println("If Statement");
+  int Age==20;
+  if (Age>18){
+ System.out.println("Eligibal for voting");
+}
+}
+}
